@@ -24,4 +24,4 @@
     - Como usuario, quiero ajustar la privacidad de mi perfil y decidir quién puede ver mi información, para tener control sobre quién puede acceder a mis datos personales y profesionales.
 
 9. Publicación de redes sociales
-   - Como usuario, quiero publicar mis redes sociales para tener un me
+   - Como usuario, quiero publicar mis redes sociales para que otros puedan conocerme mejor profesionalmente
