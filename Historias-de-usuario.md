@@ -2,8 +2,10 @@
 1. Registro de Usuario
    - Como nuevo usuario, quiero registrarme utilizando mi correo electrónico, para crear una cuenta y comenzar a utilizar la plataforma.
 
+
 2. Autenticación Segura
    - Como usuario registrado, quiero iniciar sesión de manera segura con mis credenciales, para acceder a mi cuenta y proteger mi información personal.
+
 
 3. Recuperación de Contraseña
    - Como usuario que ha olvidado su contraseña, quiero poder restablecerla a través de un enlace de recuperación enviado por correo electrónico, para recuperar el acceso a mi cuenta.
