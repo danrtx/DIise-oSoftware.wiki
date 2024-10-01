@@ -76,7 +76,7 @@
 > 26. **Gestión de habilidades y certificaciones**
 >     - Como usuario, quiero agregar habilidades y certificaciones en mi perfil, para mostrar mi desarrollo profesional.
 
-> 27. **Editar habilidades y certificaciones **
+> 27. **Editar habilidades y certificaciones**
 >   - Como usuario, quiero editar habilidades y certificaciones en mi perfil, para actualizar mi desarrollo profesional.
 
 
@@ -129,20 +129,20 @@
 
 
 > 41. **Publicación de ofertas de empleo**
-> - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos calificados que se ajusten a nuestras necesidades.
+>    - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos calificados que se ajusten a nuestras necesidades.
 
 
 > 42. **Gestión de ofertas de empleo**
-> Como empresa, quiero poder gestionar las ofertas de empleo publicadas, editándolas o eliminándolas según sea necesario, para mantener la información actualizada.
+>   - Como empresa, quiero poder gestionar las ofertas de empleo publicadas, editándolas o eliminándolas según sea necesario, para mantener la información actualizada.
 
 
 > 43. **Visualización de candidatos postulados**
-> Como empresa, quiero ver una lista de los candidatos que han postulado a nuestras ofertas, con sus perfiles completos, para evaluar y seleccionar los mejores candidatos.
+>  - Como empresa, quiero ver una lista de los candidatos que han postulado a nuestras ofertas, con sus perfiles completos, para evaluar y seleccionar los mejores candidatos.
 
 
 > 44. **Filtrado de candidatos**
-> Como empresa, quiero filtrar a los candidatos por criterios como experiencia, habilidades y ubicación, para reducir el tiempo en encontrar al candidato ideal.
+>  - Como empresa, quiero filtrar a los candidatos por criterios como experiencia, habilidades y ubicación, para reducir el tiempo en encontrar al candidato ideal.
 
 
 > 45. **Mensajería directa con candidatos**
-> Como empresa, quiero comunicarme directamente con los candidatos a través de la plataforma, para agilizar el proceso de selección y resolver dudas.
+>  - Como empresa, quiero comunicarme directamente con los candidatos a través de la plataforma, para agilizar el proceso de selección y resolver dudas.
