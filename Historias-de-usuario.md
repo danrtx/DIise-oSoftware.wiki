@@ -1,7 +1,7 @@
 > 1. **Registro de usuario**
 >    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
 
-> 2. Cierre de sesión
+> 2. **Cierre de sesión**
 > - Como usuario, quiero cerrar sesión en la plataforma para poder tener una mejor protección de mis datos y que nadie más pueda acceder
 
 > 3. **Recuperación de contraseña**
@@ -25,7 +25,7 @@
 > 9. **Publicación de contenido**
 >    - Como usuario, quiero publicar actualizaciones, artículos e imágenes, para compartir información relevante con mi red.
 
-> 10. Eliminar publicaciones de contenido
+> 10. **Eliminar publicaciones de contenido**
 > Como usuario, quiero eliminar mis publicaciones realizadas para no tener mucho contenido en mi cuenta
 
 > 11. **Interacción con publicaciones**
@@ -104,36 +104,45 @@
 >     - Como usuario, quiero poder enviar imágenes, videos y documentos a través de la mensajería directa, para compartir información relevante con mis contactos.
 
 
-
 > 35. **Desactivación temporal de la cuenta**
 >     - Como usuario, quiero poder desactivar temporalmente mi cuenta sin eliminarla, para pausarla y retomarla cuando lo desee.
+
 
 > 36. **Eliminación definitiva de la cuenta**
 >     - Como usuario, quiero poder eliminar mi cuenta y todos mis datos de manera permanente, si decido no usar más la plataforma.
 
+
 > 37. **Interfaz accesible para personas con discapacidad**
 >     - Como usuario con discapacidad, quiero que la plataforma cumpla con los estándares de accesibilidad, para poder usarla sin barreras
+
 
 > 38. **Cifrado de datos personales**
 >     - Como usuario, quiero que mis datos personales estén cifrados, para garantizar la protección de mi privacidad.
 
+
 > 39. **Sistema de reportes de contenido inapropiado**
 >     - Como usuario, quiero poder reportar contenido inapropiado en la plataforma, para contribuir a un entorno profesional seguro.
+
 
 > 40. **Control de visibilidad de publicaciones**
 >     - Como usuario, quiero poder controlar quién puede ver mis publicaciones (público, solo contactos, privado), para gestionar mi privacidad.
 
+
 > 41. **Publicación de ofertas de empleo**
 > - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos calificados que se ajusten a nuestras necesidades.
+
 
 > 42. **Gestión de ofertas de empleo**
 > Como empresa, quiero poder gestionar las ofertas de empleo publicadas, editándolas o eliminándolas según sea necesario, para mantener la información actualizada.
 
-> 43. Visualización de candidatos postulados
+
+> 43. **Visualización de candidatos postulados**
 > Como empresa, quiero ver una lista de los candidatos que han postulado a nuestras ofertas, con sus perfiles completos, para evaluar y seleccionar los mejores candidatos.
 
-> 44. Filtrado de candidatos
+
+> 44. **Filtrado de candidatos**
 > Como empresa, quiero filtrar a los candidatos por criterios como experiencia, habilidades y ubicación, para reducir el tiempo en encontrar al candidato ideal.
 
-> 45. Mensajería directa con candidatos
+
+> 45. **Mensajería directa con candidatos**
 > Como empresa, quiero comunicarme directamente con los candidatos a través de la plataforma, para agilizar el proceso de selección y resolver dudas.
