@@ -1,10 +1,10 @@
-> 1. **Registro de usuario**
+> # 1. **Registro de usuario**
 >    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
 
-> 2. **Cierre de sesión**
+> # 2. **Cierre de sesión**
 > - Como usuario, quiero cerrar sesión en la plataforma para poder tener una mejor protección de mis datos y que nadie más pueda acceder
 
-> 3. **Recuperación de contraseña**
+> # 3. **Recuperación de contraseña**
 >    - Como usuario, quiero recuperar mi contraseña a través de mi correo electrónico en caso de que la olvide, para poder volver a acceder a mi cuenta.
 
 > 4. **Creación de perfil**
