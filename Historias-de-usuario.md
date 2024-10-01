@@ -7,10 +7,10 @@
 > # 3. **Recuperación de contraseña**
 >    - Como usuario, quiero recuperar mi contraseña a través de mi correo electrónico en caso de que la olvide, para poder volver a acceder a mi cuenta.
 
-> 4. **Creación de perfil**
+> ## 4. **Creación de perfil**
 >    - Como usuario, quiero crear un perfil profesional con mi información personal, experiencia laboral y educación, para que otros usuarios puedan conocer mi trayectoria profesional.
 
-> 5. **Edición de perfil**
+> ### 5. **Edición de perfil**
 >    - Como usuario, quiero poder editar mi perfil en cualquier momento, para mantener actualizada mi información profesional.
 
 > 6. **Carga de foto y banner**
