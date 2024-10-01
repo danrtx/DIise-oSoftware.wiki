@@ -7,22 +7,22 @@
 **### 3. Cifrado de datos:** 
 * Todos los datos personales y credenciales de los usuarios deben ser cifrados tanto en tránsito como en reposo para garantizar la privacidad y protección de la información. (Seguridad)
 
-**### 4. Autenticación y autorización:** 
+### **4. Autenticación y autorización:** 
 * El sistema debe implementar autenticación robusta (como autenticación multifactor) y autorización adecuada para garantizar que solo los usuarios autorizados puedan acceder a recursos específicos. (Seguridad)
 
-**### 5. Protección contra ataques:** 
+### **5. Protección contra ataques:** 
 * La plataforma debe protegerse contra ataques comunes como SQL Injection, XSS (Cross-Site Scripting) y CSRF (Cross-Site Request Forgery). (Seguridad)
 
-**### 6. Interfaz intuitiva:** 
+###** 6. Interfaz intuitiva:** 
 * La interfaz de usuario debe ser intuitiva y fácil de usar, permitiendo a los usuarios navegar por la plataforma sin necesidad de instrucciones extensas. (Usabilidad)
 
-**### 7. Accesibilidad:** 
+###** 7. Accesibilidad:** 
 * La plataforma debe cumplir con los estándares de accesibilidad web (WCAG) para garantizar que sea usable para personas con discapacidades. (Usabilidad)
 
 ### **8. Tiempo de actividad:** 
 * El sistema debe estar disponible el 99.9% del tiempo durante las horas operativas para garantizar un servicio fiable a los usuarios. (Disponibilidad)
 
-**### 9. Recuperación ante desastres:** 
+###** 9. Recuperación ante desastres:** 
 * Debe implementarse un plan de recuperación ante desastres que permita restaurar el servicio en caso de fallos graves, minimizando el tiempo de inactividad. (Disponibilidad)
 
 ### 10. **Código limpio y documentado:** 
