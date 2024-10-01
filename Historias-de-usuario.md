@@ -1,137 +1,139 @@
-### Registro de Usuario
-1. Registro con Correo Electrónico
-   - Como usuario, quiero registrarme utilizando mi dirección de correo electrónico para crear una cuenta en la plataforma.
+> 1. **Registro de usuario**
+>    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
 
-2. Registro con Redes Sociales
-   - Como usuario, quiero registrarme utilizando mis cuentas de redes sociales para facilitar el proceso de registro.
+> 2. Cierre de sesión
+> - Como usuario, quiero cerrar sesión en la plataforma para poder tener una mejor protección de mis datos y que nadie más pueda acceder
 
-# Autenticación Segura
-3. Inicio de Sesión
-   - Como usuario, quiero iniciar sesión en la plataforma utilizando mi correo electrónico y contraseña para acceder a mi cuenta.
+> 3. **Recuperación de contraseña**
+>    - Como usuario, quiero recuperar mi contraseña a través de mi correo electrónico en caso de que la olvide, para poder volver a acceder a mi cuenta.
 
-4. Recuperación de Contraseña
-   - Como usuario, quiero recuperar mi contraseña en caso de olvidarla para poder acceder nuevamente a mi cuenta.
+> 4. **Creación de perfil**
+>    - Como usuario, quiero crear un perfil profesional con mi información personal, experiencia laboral y educación, para que otros usuarios puedan conocer mi trayectoria profesional.
 
-5. Autenticación de Dos Factores
-   - Como usuario, quiero habilitar la autenticación de dos factores para aumentar la seguridad de mi cuenta.
+> 5. **Edición de perfil**
+>    - Como usuario, quiero poder editar mi perfil en cualquier momento, para mantener actualizada mi información profesional.
 
-### Creación de Perfil Profesional
-6. Información Personal
-   - Como usuario, quiero agregar mi información personal (nombre, ubicación, etc.) a mi perfil para que otros profesionales puedan conocerme.
+> 6. **Carga de foto y banner**
+>    - Como usuario, quiero cargar una foto de perfil y un banner personalizado, para mejorar la presentación de mi perfil.
 
-7. Experiencia Laboral
-   - Como usuario, quiero agregar mi experiencia laboral a mi perfil para mostrar mi trayectoria profesional.
+> 7. **Conexión con otros usuarios**
+>    - Como usuario, quiero enviar y recibir solicitudes de conexión, para expandir mi red profesional.
 
-8. Educación
-   - Como usuario, quiero agregar mi educación a mi perfil para mostrar mis credenciales académicas.
+> 8. **Gestión de conexiones**
+>    - Como usuario, quiero gestionar mis conexiones aceptando o rechazando solicitudes, para tener control sobre mi red de contactos.
 
-9. Habilidades y Certificaciones
-   - Como usuario, quiero agregar mis habilidades y certificaciones a mi perfil para destacar mis competencias.
+> 9. **Publicación de contenido**
+>    - Como usuario, quiero publicar actualizaciones, artículos e imágenes, para compartir información relevante con mi red.
 
-### Edición de Perfil
-10. Edición de Perfil Profesional
-    - Como usuario, quiero poder editar mi perfil profesional para mantener mi información actualizada.
+> 10. Eliminar publicaciones de contenido
+> Como usuario, quiero eliminar mis publicaciones realizadas para no tener mucho contenido en mi cuenta
 
-### Carga de Foto de Perfil y Banner
-11. Subir Foto de Perfil
-    - Como usuario, quiero subir una foto de perfil para que mi perfil sea más atractivo.
+> 11. **Interacción con publicaciones**
+>     - Como usuario, quiero dar "me gusta" y comentar en publicaciones de otros usuarios, para interactuar y compartir opiniones.
 
-12. Subir Banner Personalizado
-    - Como usuario, quiero subir un banner personalizado para que mi perfil sea más atractivo.
+> 12. **Búsqueda de perfiles y empresas**
+>     - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación y experiencia, para encontrar oportunidades laborales y profesionales.
 
-### Gestión de Conexiones
-13. Enviar Solicitudes de Conexión
-    - Como usuario, quiero enviar solicitudes de conexión a otros profesionales para ampliar mi red.
+> 13. **Postulación a ofertas de empleo**
+>     - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas, para aplicar a trabajos que se ajusten a mi perfil.
 
-14. Aceptar Solicitudes de Conexión
-    - Como usuario, quiero aceptar solicitudes de conexión de otros profesionales para conectarme con ellos.
+> 14. **Gestión de postulaciones**
+>     - Como usuario, quiero gestionar el estado de mis postulaciones, para estar al tanto del progreso de mis aplicaciones.
 
-15. Rechazar Solicitudes de Conexión
-    - Como usuario, quiero rechazar solicitudes de conexión que no considere relevantes para mi red profesional.
+> 15. **Mensajería directa**
+>     - Como usuario, quiero enviar y recibir mensajes directos a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
 
-### Feed de Noticias
-16. Ver Actualizaciones de Contactos
-    - Como usuario, quiero ver las actualizaciones de mis contactos en un feed de noticias para estar al tanto de sus actividades.
+> 16. **Notificaciones en tiempo real**
+>     - Como usuario, quiero recibir notificaciones sobre solicitudes de conexión, mensajes y actualizaciones, para estar informado sobre la actividad relevante.
 
-### Publicación de Contenido
-17. Publicar Actualizaciones de Estado
-    - Como usuario, quiero publicar actualizaciones de estado para compartir mis pensamientos y actividades con mi red.
+> 17. **Configuración de privacidad**
+>     - Como usuario, quiero ajustar la privacidad de mi perfil y controlar quién puede ver mi información, para proteger mi información personal.
 
-18. Publicar Artículos
-    - Como usuario, quiero publicar artículos para compartir conocimientos y experiencias con mi red.
+> 18. **Integración con otras plataformas**
+>     - Como usuario, quiero importar datos desde otras plataformas y compartir contenido en redes sociales, para ampliar la visibilidad de mi perfil.
 
-19. Compartir Contenido Multimedia
-    - Como usuario, quiero compartir imágenes, videos y documentos para enriquecer mis publicaciones.
+> 19. **Interfaz responsiva**
+>     - Como usuario, quiero una interfaz que funcione bien en dispositivos móviles y de escritorio, para poder acceder a la plataforma desde cualquier dispositivo.
 
-### Interacción con Publicaciones
-20. Dar "Me Gusta" a Publicaciones
-    - Como usuario, quiero poder dar "me gusta" en las publicaciones de otros usuarios para interactuar con ellos.
+> 20. **Confirmación de correo electrónico**
+>     - Como usuario, quiero recibir un correo de confirmación después de registrarme, para verificar mi cuenta y poder usar la plataforma.
 
-21. Comentar en Publicaciones
-    - Como usuario, quiero poder comentar en las publicaciones de otros usuarios para interactuar con ellos.
+> 21. **Protección contra intentos fallidos de inicio de sesión**
+>     - Como usuario, quiero que el sistema limite los intentos fallidos de inicio de sesión, para proteger mi cuenta contra accesos no autorizados.
 
-### Búsqueda de Perfiles y Ofertas de Empleo
-22. Búsqueda de Perfiles
-    - Como usuario, quiero buscar perfiles de otros profesionales para encontrar posibles conexiones.
+> 22. **Restablecimiento de contraseña**
+>     - Como usuario, quiero recibir un enlace en mi correo electrónico para restablecer mi contraseña, si la olvido o deseo cambiarla.
 
-23. Búsqueda de Empresas
-    - Como usuario, quiero buscar empresas para conocer más sobre posibles empleadores.
+> 23. **Conexión con redes externas**
+>     - Como usuario, quiero poder conectar mis redes externas profesionales para compartir más información sobre mi perfil 
 
-24. Búsqueda de Ofertas de Empleo
-    - Como usuario, quiero buscar ofertas de empleo para encontrar oportunidades laborales relevantes.
+> 24. **Actualización de foto de perfil**
+>     - Como usuario, quiero poder cambiar mi foto de perfil en cualquier momento, para que mis contactos vean una imagen actualizada de mí.
 
-25. Aplicar Filtros de Búsqueda
-    - Como usuario, quiero aplicar filtros de búsqueda (ubicación, industria, nivel de experiencia) para refinar los resultados.
+> 25. **Actualización de información profesional**
+>     - Como usuario, quiero actualizar la información de mi experiencia laboral y educación, para que mi perfil refleje mis avances profesionales.
 
-### Postulación a Ofertas de Empleo
-26. Postularse a Ofertas de Empleo
-    - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas para encontrar trabajo.
+> 26. **Gestión de habilidades y certificaciones**
+>     - Como usuario, quiero agregar habilidades y certificaciones en mi perfil, para mostrar mi desarrollo profesional.
 
-### Gestión de Postulaciones
-27. Ver y Gestionar Postulaciones
-    - Como usuario, quiero ver y gestionar mis postulaciones a ofertas de empleo para hacer seguimiento de mi proceso de búsqueda de empleo.
+> 27. **Editar habilidades y certificaciones **
+>   - Como usuario, quiero editar habilidades y certificaciones en mi perfil, para actualizar mi desarrollo profesional.
 
-### Mensajería Directa
-28. Enviar Mensajes Directos
-    - Como usuario, quiero comunicarme directamente con mis conexiones a través de un sistema de mensajería para facilitar la interacción profesional.
 
-### Notificaciones en Tiempo Real
-29. Notificaciones de Solicitudes de Conexión
-    - Como usuario, quiero recibir notificaciones en tiempo real sobre nuevas solicitudes de conexión para poder responder rápidamente.
+> 28. **Eliminar habilidades y certificaciones **
+>   - Como usuario, quiero eliminar habilidades y certificaciones en mi perfil, para borrar las que ya expiraron en mi desarrollo profesional.
 
-30. Notificaciones de Mensajes
-    - Como usuario, quiero recibir notificaciones en tiempo real sobre nuevos mensajes para mantenerme comunicado.
 
-31. Notificaciones de Actualizaciones
-    - Como usuario, quiero recibir notificaciones en tiempo real sobre actualizaciones relevantes para estar informado de las actividades de mi red.
+> 29. **Publicación de comentarios**
+>     - Como usuario, quiero poder comentar en las publicaciones de otros, para interactuar y expresar mi opinión.
 
-### Configuración de Privacidad
-32. Ajustar Privacidad del Perfil
-    - Como usuario, quiero ajustar la privacidad de mi perfil para controlar quién puede ver mi información.
+> 30. **Filtrado de resultados de búsqueda**
+>     - Como usuario, quiero filtrar los resultados de búsqueda por ubicación, industria y experiencia, para encontrar contactos o empleos que se ajusten a mis necesidades.
 
-### Gestión de Configuraciones de Cuenta
-33. Gestionar Configuraciones de Cuenta
-    - Como usuario, quiero gestionar mis configuraciones de cuenta y notificaciones para personalizar mi experiencia en la plataforma.
+> 31. **Visualización detallada de ofertas de empleo**
+>     - Como usuario, quiero ver los detalles de cada oferta de empleo, para evaluar si cumplo con los requisitos antes de postularme.
 
-### Integración con Servicios de Terceros
-34. Integrar Perfil con Servicios de Terceros
-    - Como usuario, quiero integrar mi perfil con servicios de terceros para importar datos como portafolios de trabajo y certificaciones profesionales.
+> 32. **Estado de solicitudes de conexión**
+>     - Como usuario, quiero poder ver el estado de las solicitudes de conexión enviadas (pendiente, aceptada, rechazada), para saber qué contactos han respondido.
 
-### Compartir Contenido en Redes Sociales
-35. Compartir Perfil en Redes Sociales
-    - Como usuario, quiero compartir mi perfil en otras redes sociales para aumentar mi visibilidad.
+> 33. **Aceptación o rechazo de solicitudes de conexión**
+>     - Como usuario, quiero poder aceptar o rechazar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
 
-36. Compartir Publicaciones en Redes Sociales
-    - Como usuario, quiero compartir mis publicaciones en otras redes sociales para aumentar su alcance.
 
-### Interfaz Adaptable
-37. Interfaz Adaptable a Móviles y Escritorio
-    - Como usuario, quiero una interfaz de usuario intuitiva y amigable que se adapte a dispositivos móviles y de escritorio para una mejor experiencia de uso.
+> 34. **Sistema de mensajería multimedia**
+>     - Como usuario, quiero poder enviar imágenes, videos y documentos a través de la mensajería directa, para compartir información relevante con mis contactos.
 
-### Escalabilidad del Sistema
-38. Sistema Escalable
-    - Como administrador, quiero que el sistema sea escalable para manejar un número creciente de usuarios y datos.
 
-### Protección de Datos
-39. Mecanismos de Protección de Datos
-    - Como administrador, quiero incluir mecanismos para la protección de datos y la seguridad de la información personal para cumplir con las normativas de privacidad.
+
+> 35. **Desactivación temporal de la cuenta**
+>     - Como usuario, quiero poder desactivar temporalmente mi cuenta sin eliminarla, para pausarla y retomarla cuando lo desee.
+
+> 36. **Eliminación definitiva de la cuenta**
+>     - Como usuario, quiero poder eliminar mi cuenta y todos mis datos de manera permanente, si decido no usar más la plataforma.
+
+> 37. **Interfaz accesible para personas con discapacidad**
+>     - Como usuario con discapacidad, quiero que la plataforma cumpla con los estándares de accesibilidad, para poder usarla sin barreras
+
+> 38. **Cifrado de datos personales**
+>     - Como usuario, quiero que mis datos personales estén cifrados, para garantizar la protección de mi privacidad.
+
+> 39. **Sistema de reportes de contenido inapropiado**
+>     - Como usuario, quiero poder reportar contenido inapropiado en la plataforma, para contribuir a un entorno profesional seguro.
+
+> 40. **Control de visibilidad de publicaciones**
+>     - Como usuario, quiero poder controlar quién puede ver mis publicaciones (público, solo contactos, privado), para gestionar mi privacidad.
+
+> 41. **Publicación de ofertas de empleo**
+> - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos calificados que se ajusten a nuestras necesidades.
+
+> 42. **Gestión de ofertas de empleo**
+> Como empresa, quiero poder gestionar las ofertas de empleo publicadas, editándolas o eliminándolas según sea necesario, para mantener la información actualizada.
+
+> 43. Visualización de candidatos postulados
+> Como empresa, quiero ver una lista de los candidatos que han postulado a nuestras ofertas, con sus perfiles completos, para evaluar y seleccionar los mejores candidatos.
+
+> 44. Filtrado de candidatos
+> Como empresa, quiero filtrar a los candidatos por criterios como experiencia, habilidades y ubicación, para reducir el tiempo en encontrar al candidato ideal.
+
+> 45. Mensajería directa con candidatos
+> Como empresa, quiero comunicarme directamente con los candidatos a través de la plataforma, para agilizar el proceso de selección y resolver dudas.
