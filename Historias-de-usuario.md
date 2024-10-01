@@ -80,7 +80,7 @@
 >   - Como usuario, quiero editar habilidades y certificaciones en mi perfil, para actualizar mi desarrollo profesional.
 
 
-> 28. **Eliminar habilidades y certificaciones **
+> 28. **Eliminar habilidades y certificaciones**
 >   - Como usuario, quiero eliminar habilidades y certificaciones en mi perfil, para borrar las que ya expiraron en mi desarrollo profesional.
 
 
