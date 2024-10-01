@@ -1,10 +1,10 @@
-**### 1. Tiempo de respuesta:** 
+### **1. Tiempo de respuesta:** 
 * El sistema debe responder a las solicitudes del usuario en menos de 2 segundos para operaciones críticas (registro, inicio de sesión, búsqueda de perfiles). (Rendimiento)
 
-**### 2. Escalabilidad:** 
+### **2. Escalabilidad:** 
 * La plataforma debe ser capaz de manejar un aumento en el número de usuarios y datos sin degradar significativamente el rendimiento. (Rendimiento)
 
-**### 3. Cifrado de datos:** 
+### **3. Cifrado de datos:** 
 * Todos los datos personales y credenciales de los usuarios deben ser cifrados tanto en tránsito como en reposo para garantizar la privacidad y protección de la información. (Seguridad)
 
 ### **4. Autenticación y autorización:** 
