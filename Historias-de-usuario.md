@@ -8,10 +8,10 @@
 >    - Como usuario, quiero recibir un correo de confirmación después de registrarme, para verificar mi cuenta y poder usar la plataforma.
 
 > # 26. **Restablecimiento de contraseña (HU026)**
->     - Como usuario, quiero recibir un enlace en mi correo electrónico para restablecer mi contraseña, si la olvido o deseo cambiarla.
+>    - Como usuario, quiero recibir un enlace en mi correo electrónico para restablecer mi contraseña, si la olvido o deseo cambiarla.
 
 > # 3. **Cierre de sesión (HU003)**
-> - Como usuario, quiero cerrar sesión en la plataforma para poder tener una mejor protección de mis datos y que nadie más pueda acceder
+>   - Como usuario, quiero cerrar sesión en la plataforma para poder tener una mejor protección de mis datos y que nadie más pueda acceder
 
 > # 4. **Recuperación de contraseña (HU004)**
 >    - Como usuario, quiero recuperar mi contraseña a través de mi correo electrónico en caso de que la olvide, para poder volver a acceder a mi cuenta.
