@@ -5,7 +5,7 @@
 >    - Como usuario, quiero registrarme en la plataforma utilizando mis redes sociales para tener un acceso a la plataforma más sencillo.
 
 > # 24. **Confirmación de correo electrónico (HU024)**
->     - Como usuario, quiero recibir un correo de confirmación después de registrarme, para verificar mi cuenta y poder usar la plataforma.
+>    - Como usuario, quiero recibir un correo de confirmación después de registrarme, para verificar mi cuenta y poder usar la plataforma.
 
 > # 26. **Restablecimiento de contraseña (HU026)**
 >     - Como usuario, quiero recibir un enlace en mi correo electrónico para restablecer mi contraseña, si la olvido o deseo cambiarla.
