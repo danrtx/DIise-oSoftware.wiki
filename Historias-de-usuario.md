@@ -67,86 +67,86 @@
 # 23. **Búsqueda de perfiles y empresas por ubicación (HU-023)**
    - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación, para encontrar oportunidades laborales y profesionales.
 
-# 23. **Búsqueda de perfiles y empresas  por experiencia(HU-023)**
+# 24. **Búsqueda de perfiles y empresas  por experiencia(HU-024)**
    - Como usuario, quiero buscar perfiles y empresas filtrando por experiencia, para encontrar oportunidades laborales y profesionales.
 
-# 24. **Postulación a ofertas de empleo (HU-024)**
+# 25. **Postulación a ofertas de empleo (HU-025)**
    - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas, para aplicar a trabajos que se ajusten a mi perfil.
 
-# 25. **Gestión de postulaciones (HU-025)**
+# 26. **Gestión de postulaciones (HU-026)**
    - Como usuario, quiero gestionar el estado de mis postulaciones, para estar al tanto del progreso de mis aplicaciones.
 
-# 26. **Eliminación de postulaciones (HU-026)**
+# 27. **Eliminación de postulaciones (HU-027)**
    - Como usuario, quiero eliminar mis postulaciones, para retirar propuestas.
 
-# 27. **Mensajería directa (HU-027)**
+# 28. **Mensajería directa (HU-028)**
    - Como usuario, quiero contactarme con distintos perfiles profesionales o empresas para tener un mejor perfil profesional y social.
 
-# 28. **Enviar mensaje (HU-028)**
+# 29. **Enviar mensaje (HU-029)**
    - Como usuario, quiero enviar mensajes a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
 
-# 29. **Eliminar mensaje (HU-029)**
+# 30. **Eliminar mensaje (HU-030)**
    - Como usuario, quiero eliminar mis mensajes a mis conexiones para evitar posibles errores de envío.
 
-# 30. **Editar mensaje (HU-030)**
+# 31. **Editar mensaje (HU-031)**
    - Como usuario, quiero editar mis mensajes a mis conexiones para corregir errores.
 
-# 31. **Notificaciones sobre conexiones (HU-031)**
+# 32. **Notificaciones sobre conexiones (HU-032)**
    - Como usuario, quiero recibir notificaciones sobre solicitudes de conexión para estar informado sobre la actividad relevante.
 
-# 32. **Notificaciones sobre mensajes (HU-032)**
+# 33. **Notificaciones sobre mensajes (HU-033)**
    - Como usuario, quiero recibir notificaciones sobre mensajes, para estar informado sobre los mensajes directos que me llegan.
 
-# 33. **Notificaciones sobre actualizaciones (HU-033)**
+# 34. **Notificaciones sobre actualizaciones (HU-033)**
    - Como usuario, quiero recibir notificaciones sobre actualizaciones, para estar informado sobre la plataforma.
 
-# 34. **Configuración de privacidad (HU-034)**
+# 35. **Configuración de privacidad (HU-035)**
    - Como usuario, quiero ajustar la privacidad de mi perfil público o privado, para proteger mi información personal.
 
-# 35. **Configuración de privacidad de usuarios (HU-035)**
+# 36. **Configuración de privacidad de usuarios (HU-036)**
    - Como usuario, quiero controlar quién puede ver mi información, para proteger mi información personal.
 
-# 36. **Conexión con redes externas (HU-036)**
+# 37. **Conexión con redes externas (HU-037)**
    - Como usuario, quiero poder conectar mis redes externas profesionales para compartir más información sobre mi perfil.
 
-# 37. **Gestión de certificaciones (HU-037)**
+# 38. **Gestión de certificaciones (HU-038)**
    - Como usuario, quiero agregar certificaciones en mi perfil, para mostrar mi desarrollo profesional.
 
-# 38. **Editar certificaciones (HU-038)**
+# 39. **Editar certificaciones (HU-039)**
    - Como usuario, quiero editar certificaciones en mi perfil, para actualizar mi desarrollo profesional.
 
-# 39. **Eliminar habilidades y certificaciones (HU-039)**
+# 40. **Eliminar habilidades y certificaciones (HU-040)**
    - Como usuario, quiero eliminar certificaciones en mi perfil, para borrar las que ya expiraron en mi desarrollo profesional.
 
-# 40. **Publicación de comentarios (HU-040)**
+# 41. **Publicación de comentarios (HU-041)**
    - Como usuario, quiero poder comentar en las publicaciones de otros, para interactuar y expresar mi opinión.
 
-# 41. **Filtrado de resultados de búsqueda por ubicación (HU-041)**
+# 42. **Filtrado de resultados de búsqueda por ubicación (HU-042)**
    - Como usuario, quiero filtrar los resultados de búsqueda por ubicación, para encontrar contactos o empleos que se ajusten a mis necesidades.
 
-# 42. **Filtrado de resultados de búsqueda por industria (HU-042)**
+# 43. **Filtrado de resultados de búsqueda por industria (HU-043)**
    - Como usuario, quiero filtrar los resultados de búsqueda por industria, para encontrar contactos o empleos que se ajusten a mis necesidades.
 
-# 43. **Filtrado de resultados de búsqueda por experiencia (HU-043)**
+# 44. **Filtrado de resultados de búsqueda por experiencia (HU-044)**
    - Como usuario, quiero filtrar los resultados de búsqueda por experiencia, para encontrar contactos o empleos que se ajusten a mis necesidades.
 
-# 44. **Visualización detallada de ofertas de empleo (HU-044)**
+# 45. **Visualización detallada de ofertas de empleo (HU-045)**
    - Como usuario, quiero ver los detalles de cada oferta de empleo, para evaluar si cumplo con los requisitos antes de postularme.
 
-# 45. **Sistema de mensajería multimedia (HU-045)**
+# 46. **Sistema de mensajería multimedia (HU-046)**
    - Como usuario, quiero poder enviar imágenes, videos y documentos a través de la mensajería directa, para compartir información relevante con mis contactos.
 
-# 46. **Desactivación temporal de la cuenta (HU-046)**
+# 47. **Desactivación temporal de la cuenta (HU-047)**
    - Como usuario, quiero poder desactivar temporalmente mi cuenta sin eliminarla, para pausarla y retomarla cuando lo desee.
 
-# 47. **Eliminación definitiva de la cuenta (HU-047)**
+# 48. **Eliminación definitiva de la cuenta (HU-048)**
    - Como usuario, quiero poder eliminar mi cuenta y todos mis datos de manera permanente, si decido no usar más la plataforma.
 
-# 48. **Sistema de reportes de contenido inapropiado (HU-048)**
+# 49. **Sistema de reportes de contenido inapropiado (HU-049)**
    - Como usuario, quiero poder reportar contenido inapropiado en la plataforma, para contribuir a un entorno profesional seguro.
 
-# 49. **Control de visibilidad de publicaciones (HU-049)**
+# 51. **Control de visibilidad de publicaciones (HU-051)**
    - Como usuario, quiero poder controlar quién puede ver mis publicaciones (público, solo contactos, privado), para gestionar mi privacidad.
 
-# 50. **Publicación de ofertas de empleo (HU-050)**
+# 52. **Publicación de ofertas de empleo (HU-052)**
    - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos
