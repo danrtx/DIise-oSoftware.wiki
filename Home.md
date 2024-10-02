@@ -1,4 +1,4 @@
 # Colaboradores de presentación:
-## Juan José Burbano Bolaños
+## Juan José Burbano Escobar
 ## Danilo Andrés Montezuma Ibarra
 ## Juan Fernando Rosero Coral
