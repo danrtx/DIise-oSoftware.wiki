@@ -22,9 +22,6 @@
 > # 8. **Conexión con otros usuarios (HU008)**
 >    - Como usuario, quiero enviar solicitudes de conexión a otros perfiles para expandir mi red profesional.
 
-> # 9. **Registro de usuario (HU009)**
->    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
-
 > # 10. **Gestión de conexiones (HU010)**
 >    - Como usuario, quiero gestionar mis conexiones solicitadas a otros usuarios, para tener control sobre mi red de contactos.
 
