@@ -1,55 +1,61 @@
 > # 1. **Registro de usuario (HU001)**
->    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
+>    - Como usuario, quiero registrarme en la plataforma utilizando mi email, para poder crear un perfil y acceder a las funcionalidades.
 
-> # 2. **Cierre de sesión (HU002)**
+> # 2. **Registro de usuario con redes (HU002)**
+>    - Como usuario, quiero registrarme en la plataforma utilizando mis redes sociales para tener un acceso a la plataforma más sencillo.
+
+> # 3. **Cierre de sesión (HU003)**
 > - Como usuario, quiero cerrar sesión en la plataforma para poder tener una mejor protección de mis datos y que nadie más pueda acceder
 
-> # 3. **Recuperación de contraseña (HU003)**
+> # 4. **Recuperación de contraseña (HU004)**
 >    - Como usuario, quiero recuperar mi contraseña a través de mi correo electrónico en caso de que la olvide, para poder volver a acceder a mi cuenta.
 
-> # 4. **Creación de perfil (HU004)**
+> # 5. **Creación de perfil (HU005)**
 >    - Como usuario, quiero crear un perfil profesional con mi información personal, experiencia laboral y educación, para que otros usuarios puedan conocer mi trayectoria profesional.
 
-> # 5. **Edición de perfil (HU005)**
+> # 6. **Edición de perfil (HU006)**
 >    - Como usuario, quiero poder editar mi perfil en cualquier momento, para mantener actualizada mi información profesional.
 
-> # 6. **Carga de foto y banner (HU006)**
+> # 7. **Carga de foto y banner (HU007)**
 >    - Como usuario, quiero cargar una foto de perfil y un banner personalizado, para mejorar la presentación de mi perfil.
 
-> # 7. **Conexión con otros usuarios (HU007)**
->    - Como usuario, quiero enviar y recibir solicitudes de conexión, para expandir mi red profesional.
+> # 8. **Conexión con otros usuarios (HU008)**
+>    - Como usuario, quiero enviar para expandir mi red profesional.
 
-> # 8. **Gestión de conexiones (HU008)**
+> # 9. **Registro de usuario (HU001)**
+>    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
+
+> # 9. **Gestión de conexiones (HU009)**
 >    - Como usuario, quiero gestionar mis conexiones solicitadas a otros usuarios, para tener control sobre mi red de contactos.
 
-> # 9. **Aceptar conexión solicitada (HU009)**
+> # 10. **Aceptar conexión solicitada (HU010)**
 >   - Como usuario, quiero aceptar la conexión a otro usuario que solicité para tener contacto alguno con el.
 
-> # 10. **Cancelar conexión solicitada (HU010)**
+> # 11. **Cancelar conexión solicitada (HU011)**
 >   - Como usuario, quiero cancelar la conexión a otro usuario que solicité para evitar posibles mal entendidos.
 
-> # 11. **Publicación de contenido (HU011)**
+> # 12. **Publicación de contenido (HU011)**
 >    - Como usuario, quiero publicar actualizaciones, artículos e imágenes, para compartir información relevante con mi red.
 
-> # 12. **Eliminar publicaciones de contenido (HU012)**
+> # 13. **Eliminar publicaciones de contenido (HU012)**
 >    - Como usuario, quiero eliminar mis publicaciones realizadas para no tener mucho contenido en mi cuenta
 
-> # 13. **Interacción con publicaciones (HU013)**
+> # 14. **Interacción con publicaciones (HU013)**
 >     - Como usuario, quiero dar "me gusta" y comentar en publicaciones de otros usuarios, para interactuar y compartir opiniones.
 
-> # 14. **Búsqueda de perfiles y empresas (HU014)**
+> # 15. **Búsqueda de perfiles y empresas (HU014)**
 >     - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación y experiencia, para encontrar oportunidades laborales y profesionales.
 
-> # 15. **Postulación a ofertas de empleo (HU015)**
+> # 16. **Postulación a ofertas de empleo (HU015)**
 >     - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas, para aplicar a trabajos que se ajusten a mi perfil.
 
-> # 16. **Gestión de postulaciones (HU016)**
+> # 17. **Gestión de postulaciones (HU016)**
 >     - Como usuario, quiero gestionar el estado de mis postulaciones, para estar al tanto del progreso de mis aplicaciones.
 
-> # 17. **Mensajería directa (HU017)**
+> # 18. **Mensajería directa (HU017)**
 >     - Como usuario, quiero enviar y recibir mensajes directos a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
 
-> # 18. **Notificaciones en tiempo real (HU018)**
+> # 19. **Notificaciones en tiempo real (HU018)**
 >     - Como usuario, quiero recibir notificaciones sobre solicitudes de conexión, mensajes y actualizaciones, para estar informado sobre la actividad relevante.
 
 > # 19. **Configuración de privacidad (HU019)**
