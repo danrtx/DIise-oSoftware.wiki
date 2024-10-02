@@ -145,8 +145,20 @@
 # 49. **Sistema de reportes de contenido inapropiado (HU-049)**
    - Como usuario, quiero poder reportar contenido inapropiado en la plataforma, para contribuir a un entorno profesional seguro.
 
-# 51. **Control de visibilidad de publicaciones (HU-051)**
+# 50. **Control de visibilidad de publicaciones (HU-050)**
    - Como usuario, quiero poder controlar quién puede ver mis publicaciones (público, solo contactos, privado), para gestionar mi privacidad.
 
-# 52. **Publicación de ofertas de empleo (HU-052)**
-   - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos
+# 51. **Publicación de ofertas de empleo (HU-051)**
+  - Como empresa, quiero poder publicar ofertas de empleo detalladas en la plataforma, para atraer candidatos
+
+# 52. **Gestión de ofertas de empleo (HU052)**
+ - Como empresa, quiero poder gestionar las ofertas de empleo publicadas, editándolas o eliminándolas según sea necesario, para mantener la información actualizada.
+
+# 53. **Visualización de candidatos postulados (HU054)**
+ - Como empresa, quiero ver una lista de los candidatos que han postulado a nuestras ofertas, con sus perfiles completos, para evaluar y seleccionar los mejores candidatos.
+
+# 54. **Filtrado de candidatos (HU054)**
+  - Como empresa, quiero filtrar a los candidatos por criterios como experiencia, habilidades y ubicación, para reducir el tiempo en encontrar al candidato ideal.
+
+# 55. **Mensajería directa con candidatos (HU055)**
+  - Como empresa, quiero comunicarme directamente con los candidatos a través de la plataforma, para agilizar el proceso de selección y resolver dudas.
