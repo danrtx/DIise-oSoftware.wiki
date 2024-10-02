@@ -20,7 +20,7 @@
 >    - Como usuario, quiero cargar una foto de perfil y un banner personalizado, para mejorar la presentación de mi perfil.
 
 > # 8. **Conexión con otros usuarios (HU008)**
->    - Como usuario, quiero enviar para expandir mi red profesional.
+>    - Como usuario, quiero enviar solicitudes de conexión a otros perfiles para expandir mi red profesional.
 
 > # 9. **Registro de usuario (HU009)**
 >    - Como usuario, quiero registrarme en la plataforma utilizando mi correo electrónico o cuenta de redes sociales, para poder crear un perfil y acceder a las funcionalidades.
