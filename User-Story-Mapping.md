@@ -1,1 +1,1 @@
-asdasd
+https://miro.com/app/board/uXjVLazQVj4=/
