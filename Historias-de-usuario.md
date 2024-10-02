@@ -50,7 +50,16 @@
 >     - Como usuario, quiero gestionar el estado de mis postulaciones, para estar al tanto del progreso de mis aplicaciones.
 
 > # 19. **Mensajería directa (HU019)**
->     - Como usuario, quiero enviar y recibir mensajes directos a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
+>     - Como usuario, quiero contactarme con distintos perfiles profesionales o empresas para tener un mejor perfil profesional y social.
+
+> # 19. **Enviar mensaje (HU019)**
+>     - Como usuario, quiero enviar mensajes a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
+
+> # 19. **Eliminar mensaje(HU019)**
+>     - Como usuario, quiero eliminar mis mensajes a mis conexiones para evitar posibles errores de envío.
+
+> # 19. **Editar mensaje (HU019)**
+>     - Como usuario, quiero editar mis mensajes a mis conexiones para corregir errores.
 
 > # 20. **Notificaciones en tiempo real (HU021)**
 >     - Como usuario, quiero recibir notificaciones sobre solicitudes de conexión, mensajes y actualizaciones, para estar informado sobre la actividad relevante.
