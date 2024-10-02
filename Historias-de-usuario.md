@@ -26,10 +26,10 @@
 >    - Como usuario, quiero cargar una foto de perfil y un banner personalizado, para mejorar la presentación de mi perfil.
 
 > # 28. **Actualización de foto de perfil (HU028)**
->     - Como usuario, quiero poder cambiar mi foto de perfil en cualquier momento, para que mis contactos vean una imagen actualizada de mí.
+>    - Como usuario, quiero poder cambiar mi foto de perfil en cualquier momento, para que mis contactos vean una imagen actualizada de mí.
 
 > # 29. **Actualización de información profesional (HU029)**
->     - Como usuario, quiero actualizar la información de mi experiencia laboral y educación, para que mi perfil refleje mis avances profesionales.
+>    - Como usuario, quiero actualizar la información de mi experiencia laboral y educación, para que mi perfil refleje mis avances profesionales.
 
 > # 8. **Conexión con otros usuarios (HU008)**
 >    - Como usuario, quiero enviar solicitudes de conexión a otros perfiles para expandir mi red profesional.
@@ -44,16 +44,16 @@
 >   - Como usuario, quiero cancelar la conexión a otro usuario que solicité para evitar conexiones desconocidas.
 
 > # 36. **Estado de solicitudes de conexión (HU036)**
->     - Como usuario, quiero poder ver el estado de las solicitudes de conexión enviadas (pendiente, aceptada, rechazada), para saber qué contactos han respondido.
+>    - Como usuario, quiero poder ver el estado de las solicitudes de conexión enviadas (pendiente, aceptada, rechazada), para saber qué contactos han respondido.
 
 > # 37. **Aceptación de solicitudes de conexión (HU037)**
->     - Como usuario, quiero poder aceptar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
+>    - Como usuario, quiero poder aceptar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
 
 > # 38. **Rechazo de solicitudes de conexión (HU038)**
->     - Como usuario, quiero poder rechazar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
+>    - Como usuario, quiero poder rechazar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
 
 > # 39. **Eliminar solicitudes de conexión (HU039)**
->     - Como usuario, quiero poder eliminar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
+>    - Como usuario, quiero poder eliminar solicitudes de conexión de otros usuarios, para controlar quién está en mi red profesional.
 
 > # 13. **Publicación de contenido (HU013)**
 >    - Como usuario, quiero publicar actualizaciones, artículos e imágenes, para compartir información relevante con mi red.
@@ -62,31 +62,31 @@
 >    - Como usuario, quiero eliminar mis publicaciones realizadas para no tener mucho contenido en mi cuenta
 
 > # 15. **Interacción con publicaciones (HU015)**
->     - Como usuario, quiero dar "me gusta" para tener la posibilidad de expresar mi gusto al contenido que se me muestra.
+>    - Como usuario, quiero dar "me gusta" para tener la posibilidad de expresar mi gusto al contenido que se me muestra.
 
 > # 16. **Búsqueda de perfiles y empresas (HU016)**
->     - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación y experiencia, para encontrar oportunidades laborales y profesionales.
+>    - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación y experiencia, para encontrar oportunidades laborales y profesionales.
 
 > # 17. **Postulación a ofertas de empleo (HU017)**
->     - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas, para aplicar a trabajos que se ajusten a mi perfil.
+>    - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas, para aplicar a trabajos que se ajusten a mi perfil.
 
 > # 18. **Gestión de postulaciones (HU018)**
->     - Como usuario, quiero gestionar el estado de mis postulaciones, para estar al tanto del progreso de mis aplicaciones.
+>    - Como usuario, quiero gestionar el estado de mis postulaciones, para estar al tanto del progreso de mis aplicaciones.
 
 > # 18. **Eliminación de postulaciones (HU018)**
->     - Como usuario, quiero eliminar mis postulaciones, para retirar propuesta.
+>    - Como usuario, quiero eliminar mis postulaciones, para retirar propuesta.
 
 > # 19. **Mensajería directa (HU019)**
->     - Como usuario, quiero contactarme con distintos perfiles profesionales o empresas para tener un mejor perfil profesional y social.
+>    - Como usuario, quiero contactarme con distintos perfiles profesionales o empresas para tener un mejor perfil profesional y social.
 
 > # 19. **Enviar mensaje (HU019)**
->     - Como usuario, quiero enviar mensajes a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
+>    - Como usuario, quiero enviar mensajes a mis conexiones, para comunicarme de manera efectiva con otros profesionales.
 
 > # 19. **Eliminar mensaje(HU019)**
->     - Como usuario, quiero eliminar mis mensajes a mis conexiones para evitar posibles errores de envío.
+>    - Como usuario, quiero eliminar mis mensajes a mis conexiones para evitar posibles errores de envío.
 
 > # 19. **Editar mensaje (HU019)**
->     - Como usuario, quiero editar mis mensajes a mis conexiones para corregir errores.
+>    - Como usuario, quiero editar mis mensajes a mis conexiones para corregir errores.
 
 > # 20. **Notificaciones sobre conexiones (HU021)**
 >     - Como usuario, quiero recibir notificaciones sobre solicitudes de conexión para estar informado sobre la actividad relevante.
