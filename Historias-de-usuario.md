@@ -64,8 +64,11 @@
 # 22. **Interacción con publicaciones (HU-022)**
    - Como usuario, quiero dar "me gusta" para tener la posibilidad de expresar mi gusto al contenido que se me muestra.
 
-# 23. **Búsqueda de perfiles y empresas (HU-023)**
-   - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación y experiencia, para encontrar oportunidades laborales y profesionales.
+# 23. **Búsqueda de perfiles y empresas por ubicación (HU-023)**
+   - Como usuario, quiero buscar perfiles y empresas filtrando por ubicación, para encontrar oportunidades laborales y profesionales.
+
+# 23. **Búsqueda de perfiles y empresas  por experiencia(HU-023)**
+   - Como usuario, quiero buscar perfiles y empresas filtrando por experiencia, para encontrar oportunidades laborales y profesionales.
 
 # 24. **Postulación a ofertas de empleo (HU-024)**
    - Como usuario, quiero postularme a ofertas de empleo publicadas por empresas, para aplicar a trabajos que se ajusten a mi perfil.
@@ -109,7 +112,7 @@
 # 37. **Gestión de certificaciones (HU-037)**
    - Como usuario, quiero agregar certificaciones en mi perfil, para mostrar mi desarrollo profesional.
 
-# 38. **Editar habilidades y certificaciones (HU-038)**
+# 38. **Editar certificaciones (HU-038)**
    - Como usuario, quiero editar certificaciones en mi perfil, para actualizar mi desarrollo profesional.
 
 # 39. **Eliminar habilidades y certificaciones (HU-039)**
